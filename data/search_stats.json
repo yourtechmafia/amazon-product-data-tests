@@ -1,0 +1,74 @@
+{
+  "mechanical keyboard": {
+    "status": 200,
+    "credits": 5,
+    "rows": 31,
+    "unique_asins": 29,
+    "sponsored": 14,
+    "price_zero_or_missing": 1,
+    "organic_unique": 16
+  },
+  "coffee maker": {
+    "status": 200,
+    "credits": 5,
+    "rows": 67,
+    "unique_asins": 64,
+    "sponsored": 18,
+    "price_zero_or_missing": 0,
+    "organic_unique": 48
+  },
+  "running shoes men": {
+    "status": 200,
+    "credits": 5,
+    "rows": 72,
+    "unique_asins": 71,
+    "sponsored": 23,
+    "price_zero_or_missing": 0,
+    "organic_unique": 48
+  },
+  "lego set": {
+    "status": 200,
+    "credits": 5,
+    "rows": 75,
+    "unique_asins": 71,
+    "sponsored": 26,
+    "price_zero_or_missing": 0,
+    "organic_unique": 48
+  },
+  "protein powder": {
+    "status": 200,
+    "credits": 5,
+    "rows": 74,
+    "unique_asins": 70,
+    "sponsored": 25,
+    "price_zero_or_missing": 1,
+    "organic_unique": 48
+  },
+  "iphone 16 case": {
+    "status": 200,
+    "credits": 5,
+    "rows": 23,
+    "unique_asins": 21,
+    "sponsored": 6,
+    "price_zero_or_missing": 3,
+    "organic_unique": 16
+  },
+  "board games for adults": {
+    "status": 200,
+    "credits": 5,
+    "rows": 75,
+    "unique_asins": 67,
+    "sponsored": 26,
+    "price_zero_or_missing": 1,
+    "organic_unique": 48
+  },
+  "vitamin d3": {
+    "status": 200,
+    "credits": 5,
+    "rows": 74,
+    "unique_asins": 71,
+    "sponsored": 25,
+    "price_zero_or_missing": 0,
+    "organic_unique": 48
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "source": "scrapingbee",
+  "marketplace": "amazon.com",
+  "asin": "B0DD5LWYBK",
+  "parent_asin": "B0FNNFQ7ZT",
+  "captured_at": "2026-12-09T13:53:04Z",
+  "zip_code": null,
+  "title": "OtterBox iPhone 16 Defender Series Case - Black",
+  "brand": "OtterBox",
+  "currency": "USD",
+  "price": null,
+  "list_price": null,
+  "shipping": 0.0,
+  "availability_raw": "In Stock",
+  "availability_normalized": "in_stock",
+  "rating": 4.4,
+  "review_count": 7053,
+  "buy_box_seller": "Amazon.com",
+  "variation_count": 51,
+  "flags": [
+    "no_buy_box_price"
+  ]
+}

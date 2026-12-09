@@ -1,0 +1,106 @@
+{
+ "asin": {
+  "present": 96,
+  "of": 96
+ },
+ "parent_asin": {
+  "present": 96,
+  "of": 96
+ },
+ "parent_asin differs (has variants)": {
+  "present": 80,
+  "of": 96
+ },
+ "variations list": {
+  "present": 80,
+  "of": 96
+ },
+ "product_name": {
+  "present": 96,
+  "of": 96
+ },
+ "brand (top-level)": {
+  "present": 82,
+  "of": 96
+ },
+ "brand (top-level or product_details)": {
+  "present": 96,
+  "of": 96
+ },
+ "description": {
+  "present": 88,
+  "of": 96
+ },
+ "bullet_points": {
+  "present": 92,
+  "of": 96
+ },
+ "price_buybox > 0": {
+  "present": 93,
+  "of": 96
+ },
+ "price_strikethrough > 0 (list price)": {
+  "present": 73,
+  "of": 96
+ },
+ "price_shipping > 0": {
+  "present": 0,
+  "of": 96
+ },
+ "coupon": {
+  "present": 9,
+  "of": 96
+ },
+ "currency": {
+  "present": 96,
+  "of": 96
+ },
+ "stock text": {
+  "present": 94,
+  "of": 96
+ },
+ "featured_merchant name": {
+  "present": 95,
+  "of": 96
+ },
+ "Buy Box seller is Amazon.com": {
+  "present": 58,
+  "of": 96
+ },
+ "rating": {
+  "present": 96,
+  "of": 96
+ },
+ "reviews_count": {
+  "present": 96,
+  "of": 96
+ },
+ "reviews (text)": {
+  "present": 0,
+  "of": 96
+ },
+ "images": {
+  "present": 96,
+  "of": 96
+ },
+ "has_videos": {
+  "present": 87,
+  "of": 96
+ },
+ "category": {
+  "present": 88,
+  "of": 96
+ },
+ "sales_rank": {
+  "present": 84,
+  "of": 96
+ },
+ "delivery": {
+  "present": 95,
+  "of": 96
+ },
+ "is_prime": {
+  "present": 92,
+  "of": 96
+ }
+}

@@ -1,0 +1,9 @@
+2026-12-09 14:52:37,666 INFO product {'query': 'B0BXQ6NRRN', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 14:52:37,731 INFO product {'query': 'B0D14N2QZF', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+...
+2026-12-09 14:53:39,077 WARNING product {'query': 'B084293MGV', 'domain': 'com', 'light_request': 'true'} -> 500, retry 1 in 2.5 s
+2026-12-09 14:53:46,796 WARNING product {'query': 'B084293MGV', 'domain': 'com', 'light_request': 'true'} -> 500, retry 2 in 4.8 s
+2026-12-09 14:53:56,381 WARNING product {'query': 'B084293MGV', 'domain': 'com', 'light_request': 'true'} -> 500, retry 3 in 8.2 s
+2026-12-09 14:54:09,003 ERROR product {'query': 'B084293MGV', 'domain': 'com', 'light_request': 'true'} failed after 4 attempts
+...
+96 ok, 4 failed, 480 credits

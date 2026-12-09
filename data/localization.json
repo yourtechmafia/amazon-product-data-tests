@@ -1,0 +1,1094 @@
+[
+ {
+  "asin": "B0D14N2QZF",
+  "context": {
+   "domain": "com"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 68.99,
+   "price_buybox": 68.99,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Wednesday, December 23"
+     },
+     "type": "FREE delivery"
+    }
+   ],
+   "product_name": "AULA F75 Pro Wireless Mechanical Keyboard,75% Hot Swappable Custom Keyboard with Knob,RGB Backlit,Pre-lubed Reaper Switches,Side Printed PBT Keycaps,2.4GHz/USB-C/BT5.0 Mechanical Gaming Keyboards"
+  }
+ },
+ {
+  "asin": "B01GJOMWVA",
+  "context": {
+   "domain": "com"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 34.99,
+   "price_buybox": 34.99,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Tomorrow, December 10"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "BLACK+DECKER 12-Cup Drip Coffee Maker with Vortex Brewing"
+  }
+ },
+ {
+  "asin": "B0DM37H7G6",
+  "context": {
+   "domain": "com"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 109.95,
+   "price_buybox": 109.95,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Tomorrow, December 10"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "Brooks Men's Adrenaline GTS 25 Running Shoe"
+  }
+ },
+ {
+  "asin": "B0BXQ6NRRN",
+  "context": {
+   "domain": "com"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 136.99,
+   "price_buybox": 136.99,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 21"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "17",
+      "from": "December 14"
+     },
+     "type": "Or fastest delivery"
+    }
+   ],
+   "product_name": "LEGO Harry Potter Hogwarts Castle and Grounds 76419"
+  }
+ },
+ {
+  "asin": "B000GISU1M",
+  "context": {
+   "domain": "com"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 99.8,
+   "price_buybox": 99.8,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Tomorrow, December 10"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "Optimum Nutrition Gold Standard Whey Protein Powder, Vanilla Ice Cream, 5LB"
+  }
+ },
+ {
+  "asin": "B0DCBZ3D8F",
+  "context": {
+   "domain": "com"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 19.79,
+   "price_buybox": 19.79,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Tomorrow, December 10"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "Miracase for iPhone 16 Case 6.1'', Full-Body Bumper Phone case with Built-in Full Glass Screen &Camera Control,No Gap,Compatible with MagSafe,Drop Proof 16 Cover,Black"
+  }
+ },
+ {
+  "asin": "B0778TY7XP",
+  "context": {
+   "domain": "com"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 9.99,
+   "price_buybox": 9.99,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "21",
+      "from": "December 17"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "17",
+      "from": "December 14"
+     },
+     "type": "Or fastest delivery"
+    }
+   ],
+   "product_name": "I should have known that! - A Trivia Game About Things You Oughta Know, Green"
+  }
+ },
+ {
+  "asin": "B004U3Y8OM",
+  "context": {
+   "domain": "com"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 8.99,
+   "price_buybox": 8.99,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Tomorrow, December 10"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "Nature Made Vitamin D3 1000 IU (25 mcg), 300 Vitamin D Softgels"
+  }
+ },
+ {
+  "asin": "B0CF3VGQFL",
+  "context": {
+   "domain": "com"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 29.99,
+   "price_buybox": 29.99,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Friday, December 11"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "Redragon Mechanical Gaming Keyboard Wired, 11 Programmable Backlit Modes, Hot-Swappable Red Switch, Anti-Ghosting, Double-Shot PBT Keycaps, Light Up Keyboard for PC Mac"
+  }
+ },
+ {
+  "asin": "B0D8LXRHQ8",
+  "context": {
+   "domain": "com"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 129.99,
+   "price_buybox": 129.99,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Tomorrow, December 10"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "Keurig K-Duo Gen 2 Hot & Iced Single Serve & Carafe Coffee Maker, Black"
+  }
+ },
+ {
+  "asin": "B0D14N2QZF",
+  "context": {
+   "domain": "com",
+   "zip_code": "90210"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 68.99,
+   "price_buybox": 68.99,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Today, 3 PM - 6 PM"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "AULA F75 Pro Wireless Mechanical Keyboard,75% Hot Swappable Custom Keyboard with Knob,RGB Backlit,Pre-lubed Reaper Switches,Side Printed PBT Keycaps,2.4GHz/USB-C/BT5.0 Mechanical Gaming Keyboards"
+  }
+ },
+ {
+  "asin": "B0D14N2QZF",
+  "context": {
+   "domain": "com",
+   "zip_code": "60601"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 68.99,
+   "price_buybox": 68.99,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Today, 3 PM - 6 PM"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "AULA F75 Pro Wireless Mechanical Keyboard,75% Hot Swappable Custom Keyboard with Knob,RGB Backlit,Pre-lubed Reaper Switches,Side Printed PBT Keycaps,2.4GHz/USB-C/BT5.0 Mechanical Gaming Keyboards"
+  }
+ },
+ {
+  "asin": "B01GJOMWVA",
+  "context": {
+   "domain": "com",
+   "zip_code": "90210"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 34.99,
+   "price_buybox": 34.99,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Today, 9 AM - 12 PM"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "BLACK+DECKER 12-Cup Drip Coffee Maker with Vortex Brewing"
+  }
+ },
+ {
+  "asin": "B01GJOMWVA",
+  "context": {
+   "domain": "com",
+   "zip_code": "60601"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 34.99,
+   "price_buybox": 34.99,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Today, 3 PM - 6 PM"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "BLACK+DECKER 12-Cup Drip Coffee Maker with Vortex Brewing"
+  }
+ },
+ {
+  "asin": "B0DM37H7G6",
+  "context": {
+   "domain": "com",
+   "zip_code": "90210"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 109.95,
+   "price_buybox": 109.95,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Tomorrow, December 10"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "Brooks Men's Adrenaline GTS 25 Running Shoe"
+  }
+ },
+ {
+  "asin": "B0DM37H7G6",
+  "context": {
+   "domain": "com",
+   "zip_code": "60601"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 109.95,
+   "price_buybox": 109.95,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Friday, December 11"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "Brooks Men's Adrenaline GTS 25 Running Shoe"
+  }
+ },
+ {
+  "asin": "B0BXQ6NRRN",
+  "context": {
+   "domain": "com",
+   "zip_code": "90210"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 136.99,
+   "price_buybox": 136.99,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Tomorrow, December 10"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "LEGO Harry Potter Hogwarts Castle and Grounds 76419"
+  }
+ },
+ {
+  "asin": "B0BXQ6NRRN",
+  "context": {
+   "domain": "com",
+   "zip_code": "60601"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 136.99,
+   "price_buybox": 136.99,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Tuesday, December 15"
+     },
+     "type": "FREE delivery"
+    }
+   ],
+   "product_name": "LEGO Harry Potter Hogwarts Castle and Grounds 76419"
+  }
+ },
+ {
+  "asin": "B000GISU1M",
+  "context": {
+   "domain": "com",
+   "zip_code": "90210"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 99.8,
+   "price_buybox": 99.8,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Today, 5 PM - 8 PM"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "Optimum Nutrition Gold Standard Whey Protein Powder, Vanilla Ice Cream, 5LB"
+  }
+ },
+ {
+  "asin": "B000GISU1M",
+  "context": {
+   "domain": "com",
+   "zip_code": "60601"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 99.8,
+   "price_buybox": 99.8,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Today, 3 PM - 6 PM"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "Optimum Nutrition Gold Standard Whey Protein Powder, Vanilla Ice Cream, 5LB"
+  }
+ },
+ {
+  "asin": "B0DCBZ3D8F",
+  "context": {
+   "domain": "com",
+   "zip_code": "90210"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 19.79,
+   "price_buybox": 19.79,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Today, 3 PM - 6 PM"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "Miracase for iPhone 16 Case 6.1'', Full-Body Bumper Phone case with Built-in Full Glass Screen &Camera Control,No Gap,Compatible with MagSafe,Drop Proof 16 Cover,Black"
+  }
+ },
+ {
+  "asin": "B0DCBZ3D8F",
+  "context": {
+   "domain": "com",
+   "zip_code": "60601"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 19.79,
+   "price_buybox": 19.79,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Today, 3 PM - 6 PM"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "Miracase for iPhone 16 Case 6.1'', Full-Body Bumper Phone case with Built-in Full Glass Screen &Camera Control,No Gap,Compatible with MagSafe,Drop Proof 16 Cover,Black"
+  }
+ },
+ {
+  "asin": "B0778TY7XP",
+  "context": {
+   "domain": "com",
+   "zip_code": "90210"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 9.99,
+   "price_buybox": 9.99,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "18",
+      "from": "December 15"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Today, 3 PM - 6 PM"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "I should have known that! - A Trivia Game About Things You Oughta Know, Green"
+  }
+ },
+ {
+  "asin": "B0778TY7XP",
+  "context": {
+   "domain": "com",
+   "zip_code": "60601"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 9.99,
+   "price_buybox": 9.99,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "19",
+      "from": "December 16"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "16",
+      "from": "December 13"
+     },
+     "type": "Or fastest delivery"
+    }
+   ],
+   "product_name": "I should have known that! - A Trivia Game About Things You Oughta Know, Green"
+  }
+ },
+ {
+  "asin": "B004U3Y8OM",
+  "context": {
+   "domain": "com",
+   "zip_code": "90210"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 8.99,
+   "price_buybox": 8.99,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Today, 3 PM - 6 PM"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "Nature Made Vitamin D3 1000 IU (25 mcg), 300 Vitamin D Softgels"
+  }
+ },
+ {
+  "asin": "B004U3Y8OM",
+  "context": {
+   "domain": "com",
+   "zip_code": "60601"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 8.99,
+   "price_buybox": 8.99,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Today, 3 PM - 6 PM"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "Nature Made Vitamin D3 1000 IU (25 mcg), 300 Vitamin D Softgels"
+  }
+ },
+ {
+  "asin": "B0CF3VGQFL",
+  "context": {
+   "domain": "com",
+   "zip_code": "90210"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 29.99,
+   "price_buybox": 29.99,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Friday, December 11"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "Redragon Mechanical Gaming Keyboard Wired, 11 Programmable Backlit Modes, Hot-Swappable Red Switch, Anti-Ghosting, Double-Shot PBT Keycaps, Light Up Keyboard for PC Mac"
+  }
+ },
+ {
+  "asin": "B0CF3VGQFL",
+  "context": {
+   "domain": "com",
+   "zip_code": "60601"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 29.99,
+   "price_buybox": 29.99,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Today, 3 PM - 6 PM"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "Redragon Mechanical Gaming Keyboard Wired, 11 Programmable Backlit Modes, Hot-Swappable Red Switch, Anti-Ghosting, Double-Shot PBT Keycaps, Light Up Keyboard for PC Mac"
+  }
+ },
+ {
+  "asin": "B0D8LXRHQ8",
+  "context": {
+   "domain": "com",
+   "zip_code": "90210"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 129.99,
+   "price_buybox": 129.99,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Today, 9 AM - 12 PM"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "Keurig K-Duo Gen 2 Hot & Iced Single Serve & Carafe Coffee Maker, Black"
+  }
+ },
+ {
+  "asin": "B0D8LXRHQ8",
+  "context": {
+   "domain": "com",
+   "zip_code": "60601"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 129.99,
+   "price_buybox": 129.99,
+   "currency": "USD",
+   "stock": "In Stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Monday, December 14"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Today, 3 PM - 6 PM"
+     },
+     "type": "Prime members"
+    }
+   ],
+   "product_name": "Keurig K-Duo Gen 2 Hot & Iced Single Serve & Carafe Coffee Maker, Black"
+  }
+ },
+ {
+  "asin": "B0D14N2QZF",
+  "context": {
+   "domain": "co.uk"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 0,
+   "price_buybox": -1,
+   "currency": "GBP",
+   "stock": "Currently unavailable. We don't know when or if this item will be back in stock.",
+   "delivery": [],
+   "product_name": "AULA F75 Wireless Mechanical Keyboard, Gasket Mounted, Hot Swappable, Pre-lubed Reaper Switches, RGB Backlit, 2.4GHz/Type-C/Bluetooth Gaming Keyboard (75%)"
+  }
+ },
+ {
+  "asin": "B0D14N2QZF",
+  "context": {
+   "domain": "de"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 98.15,
+   "price_buybox": 98.15,
+   "currency": "EUR",
+   "stock": "Nur noch 1 auf Lager",
+   "delivery": [
+    {
+     "date": {
+      "by": "Montag, 14. Dezember"
+     },
+     "type": "GRATIS Lieferung"
+    },
+    {
+     "date": {
+      "by": "Freitag, 11. Dezember"
+     },
+     "type": "Oder schnellste Lieferung"
+    }
+   ],
+   "product_name": "AULA Head Strap f\u00fcr Mate Quest 3, mechanische Tastatur mit Hot-Swap-Funktion"
+  }
+ },
+ {
+  "asin": "B01GJOMWVA",
+  "context": {
+   "domain": "co.uk"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 0,
+   "price_buybox": -1,
+   "currency": "GBP",
+   "stock": "Currently unavailable. We don't know when or if this item will be back in stock.",
+   "delivery": [],
+   "product_name": "BLACK + DECKER CM1160B 12-Cup Programmable Coffee Maker, Black/Stainless Steel"
+  }
+ },
+ {
+  "asin": "B01GJOMWVA",
+  "context": {
+   "domain": "de"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 0,
+   "price_buybox": -1,
+   "currency": "EUR",
+   "stock": "Derzeit nicht verf\u00fcgbar. Ob und wann dieser Artikel wieder vorr\u00e4tig sein wird, ist unbekannt.",
+   "delivery": [],
+   "product_name": "BLACK + DECKER CM1160B-1 CM1160B Programmierbare Kaffeemaschine, 12 Tassen, Kunststoff Glas, 5 Ounces, Schwarz/Edelstahl"
+  }
+ },
+ {
+  "asin": "B0DM37H7G6",
+  "context": {
+   "domain": "co.uk"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 0,
+   "price_buybox": -1,
+   "currency": "GBP",
+   "stock": "",
+   "delivery": [],
+   "product_name": "Brooks Adrenaline GTS 25 Road Running Shoes Mens"
+  }
+ },
+ {
+  "asin": "B0DM37H7G6",
+  "context": {
+   "domain": "de"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 191,
+   "price_buybox": 191,
+   "currency": "EUR",
+   "stock": "Gew\u00f6hnlich versandfertig in 4 bis 5 Tagen",
+   "delivery": [
+    {
+     "date": {
+      "by": "8. Januar",
+      "from": "4."
+     },
+     "type": "GRATIS Lieferung"
+    },
+    {
+     "date": {
+      "by": "22. Dezember",
+      "from": "21."
+     },
+     "type": "Oder schnellste Lieferung"
+    }
+   ],
+   "product_name": "Brooks Adrenaline GTS 25 f\u00fcr Herren, Lauf- und Walking-Schuh mit guter St\u00fctzfunktion"
+  }
+ },
+ {
+  "asin": "B0BXQ6NRRN",
+  "context": {
+   "domain": "co.uk"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 0,
+   "price_buybox": -1,
+   "currency": "GBP",
+   "stock": "",
+   "delivery": [],
+   "product_name": "LEGO Harry Potter Hogwarts Castle and Grounds 76419 Building Set, Gift Idea for Adults, Buildable Display Model, Collectible Harry Potter Playset, Recreate Iconic Scenes from The Wizarding World"
+  }
+ },
+ {
+  "asin": "B0BXQ6NRRN",
+  "context": {
+   "domain": "de"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 0,
+   "price_buybox": -1,
+   "currency": "EUR",
+   "stock": "",
+   "delivery": [],
+   "product_name": "LEGO Harry Potter Hogwarts Schloss und Gel\u00e4nde 76419 Bauset, Geschenkidee f\u00fcr Erwachsene, baubares Ausstellungsmodell, Harry Potter Spielset, Sammle ikonische Szenen aus der Zauberwelt nachstellen"
+  }
+ },
+ {
+  "asin": "B000GISU1M",
+  "context": {
+   "domain": "co.uk"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 98,
+   "price_buybox": 98,
+   "currency": "GBP",
+   "stock": "In stock",
+   "delivery": [
+    {
+     "date": {
+      "by": "Saturday, 12 December"
+     },
+     "type": "FREE delivery"
+    },
+    {
+     "date": {
+      "by": "Friday, 11 December"
+     },
+     "type": "Or fastest delivery"
+    }
+   ],
+   "product_name": "Optimum Nutrition Gold Standard 100% Whey Protein Powder, 2.28 kg"
+  }
+ },
+ {
+  "asin": "B000GISU1M",
+  "context": {
+   "domain": "de"
+  },
+  "status": 200,
+  "credits": 5,
+  "result": {
+   "price": 109.99,
+   "price_buybox": 109.99,
+   "currency": "EUR",
+   "stock": "Auf Lager",
+   "delivery": [
+    {
+     "date": {
+      "by": "Freitag, 11. Dezember"
+     },
+     "type": "GRATIS Lieferung"
+    }
+   ],
+   "product_name": "Optimum Nutrition Gold Standard 100% Whey Proteinpulver,2.28 kg"
+  }
+ }
+]

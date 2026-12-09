@@ -1,0 +1,11 @@
+2026-12-09 15:07:15,067 INFO pricing {'asin': 'B0BNWCWG7L', 'domain': 'com'} -> 200, 5 credits
+Amazon.com               New     499.99 +  0.00 shipping =   499.99 USD
+Marco's Emporium         New     499.95 +  8.63 shipping =   508.58 USD
+TBT                      New     549.95 +  0.00 shipping =   549.95 USD
+A *Deal* 4 U             New     581.19 + 48.76 shipping =   629.95 USD
+99Diecast                New     644.99 + 14.79 shipping =   659.78 USD
+O.P. Taylor's Toy Store  New     649.99 + 39.18 shipping =   689.17 USD
+pexils                   New     689.99 +  8.00 shipping =   697.99 USD
+3 BRICKS                 New     649.99 + 71.48 shipping =   721.47 USD
+3 BRICKS                 New     759.99 + 71.48 shipping =   831.47 USD
+kamannka                 New     846.85 +  0.00 shipping =   846.85 USD

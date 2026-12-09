@@ -1,0 +1,4 @@
+{"asin": "B08429Z8NY", "captured_at": "2026-12-09T14:03:42+00:00", "reason": "HTTP 500: {'error': 'Amazon returned an empty page for this product, please try again.'}"}
+{"asin": "B084293MGV", "captured_at": "2026-12-09T14:04:07+00:00", "reason": "HTTP 500: {'error': 'Amazon returned an empty page for this product, please try again.'}"}
+{"asin": "B0845Z2TC5", "captured_at": "2026-12-09T14:04:08+00:00", "reason": "HTTP 500: {'error': 'Amazon returned an empty page for this product, please try again.'}"}
+{"asin": "B089QWDQ3M", "captured_at": "2026-12-09T14:04:21+00:00", "reason": "HTTP 500: {'error': 'Amazon returned an empty page for this product, please try again.'}"}

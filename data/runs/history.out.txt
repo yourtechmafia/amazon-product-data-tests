@@ -1,0 +1,4 @@
+B0CGCMS31N: price 39.99 -> 39.99, in_stock -> in_stock, seller Amazon.com -> Natural Bliss Shop, +0 reviews
+B0DM37H7G6: price 109.95 -> 109.95, in_stock -> in_stock, seller Montaro -> Charm City Run, +0 reviews
+B0DM3MLYNL: price 109.95 -> 109.95, in_stock -> in_stock, seller Playmakers -> Zappos, +0 reviews
+B0DM3WBCT5: price 109.95 -> 109.95, in_stock -> in_stock, seller FIT2RUN -> Playmakers, +0 reviews

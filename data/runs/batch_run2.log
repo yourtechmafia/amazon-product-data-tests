@@ -1,0 +1,115 @@
+  warnings.warn(*args, **kwargs)
+  warnings.warn(*args, **kwargs)
+2026-12-09 15:02:25,508 INFO product {'query': 'B01GJOMWVA', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:25,884 INFO product {'query': 'B0BXQ6NRRN', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:26,174 INFO product {'query': 'B000GISU1M', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:26,476 INFO product {'query': 'B0DM37H7G6', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:26,837 INFO product {'query': 'B0D14N2QZF', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:29,047 INFO product {'query': 'B0DCBZ3D8F', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:29,275 INFO product {'query': 'B0778TY7XP', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:30,819 INFO product {'query': 'B0CF3VGQFL', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:31,276 INFO product {'query': 'B004U3Y8OM', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:31,277 INFO product {'query': 'B0D8LXRHQ8', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:32,615 INFO product {'query': 'B0DPHRX66K', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:33,556 INFO product {'query': 'B0FMS6CHD9', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:34,598 INFO product {'query': 'B07Y5P1YHR', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:34,703 INFO product {'query': 'B0DPQDZC4P', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:36,508 INFO product {'query': 'B00GB85JR4', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:36,732 INFO product {'query': 'B08Z6X4NK3', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:38,744 INFO product {'query': 'B09XBVT7WX', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:39,385 INFO product {'query': 'B09XBB6J3K', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:39,891 INFO product {'query': 'B0DJ19VGDD', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:40,330 INFO product {'query': 'B000QSNYGI', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:40,360 INFO product {'query': 'B002DYIZH6', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:41,645 INFO product {'query': 'B0GWGTFHZB', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:43,077 INFO product {'query': 'B09S3ZJJRM', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:44,206 INFO product {'query': 'B0C9ZJHQHM', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:44,358 INFO product {'query': 'B004GJYTF8', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:44,448 INFO product {'query': 'B09715G57M', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:45,472 INFO product {'query': 'B087T7D7KS', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:46,239 INFO product {'query': 'B0FMS84RFJ', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:47,775 INFO product {'query': 'B000GIQT3I', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:47,855 INFO product {'query': 'B093HBBMPT', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:47,926 INFO product {'query': 'B0F3C39M85', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:49,562 INFO product {'query': 'B09SR2KX9D', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:51,138 INFO product {'query': 'B0CGY3ZB24', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:51,299 INFO product {'query': 'B00EI7DPPI', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:51,530 INFO product {'query': 'B0DM3VRGSH', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:51,556 INFO product {'query': 'B0G3PTHM36', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:54,019 INFO product {'query': 'B000GISTZ4', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:54,650 INFO product {'query': 'B07G2VHPRW', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:55,162 INFO product {'query': 'B0DD5LWYBK', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:55,454 INFO product {'query': 'B004U3Y8SI', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:55,861 INFO product {'query': 'B0DBZGH5XM', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:57,299 INFO product {'query': 'B0C8B9V7HR', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:58,139 INFO product {'query': 'B0DJGBZNPH', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:58,630 INFO product {'query': 'B0G2SZQS1C', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:59,054 INFO product {'query': 'B0F8V7TYFF', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:02:59,616 INFO product {'query': 'B00J074W7Q', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:00,838 INFO product {'query': 'B083S1R2Z1', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:01,992 INFO product {'query': 'B00DN4VCA2', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:02,687 INFO product {'query': 'B09LK1P1RD', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:02,826 INFO product {'query': 'B085NLFY9F', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:03,712 INFO product {'query': 'B0G2T2FLDJ', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:04,399 INFO product {'query': 'B0DM3MLYNL', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:05,905 INFO product {'query': 'B002DYIZHG', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:06,638 INFO product {'query': 'B0FM23CNBM', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:06,666 INFO product {'query': 'B084D2XQ9F', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:07,670 INFO product {'query': 'B07ZGDPT4M', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:07,839 INFO product {'query': 'B008GC9T6A', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:10,282 INFO product {'query': 'B07684BPLB', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:10,540 INFO product {'query': 'B0FMS7XL6Q', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:10,626 INFO product {'query': 'B0DPHZ2L7B', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:11,577 INFO product {'query': 'B0DB1B3GH6', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:13,460 INFO product {'query': 'B0CWVMNNFV', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:14,287 INFO product {'query': 'B099J2SWXV', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:14,371 WARNING product {'query': 'B08429Z8NY', 'domain': 'com', 'light_request': 'true'} -> 500, retry 1 in 2.5 s
+2026-12-09 15:03:14,743 INFO product {'query': 'B07ZGDD6B1', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:14,745 INFO product {'query': 'B07S98411N', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:17,487 INFO product {'query': 'B0DM3WBCT5', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:17,964 INFO product {'query': 'B0FMS91VM1', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:18,036 INFO product {'query': 'B0CGCMS31N', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:18,098 INFO product {'query': 'B0CQ3JTR6F', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:21,080 WARNING product {'query': 'B08429Z8NY', 'domain': 'com', 'light_request': 'true'} -> 500, retry 2 in 4.2 s
+2026-12-09 15:03:21,537 INFO product {'query': 'B07T446163', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:22,246 INFO product {'query': 'B078NN17K3', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:22,409 INFO product {'query': 'B0FGGZK4X7', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:22,802 INFO product {'query': 'B07255MPRN', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:25,995 INFO product {'query': 'B0DRW6KZKF', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:26,124 INFO product {'query': 'B0CQ32D39X', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:26,191 INFO product {'query': 'B0DD62575P', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:26,699 INFO product {'query': 'B0BZXMXTT2', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:29,071 INFO product {'query': 'B0FMGJSSXT', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:29,786 WARNING product {'query': 'B08429Z8NY', 'domain': 'com', 'light_request': 'true'} -> 500, retry 3 in 8.9 s
+2026-12-09 15:03:29,932 INFO product {'query': 'B0DZ28ZGYL', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:30,082 INFO product {'query': 'B07PFLM2LK', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:32,388 WARNING product {'query': 'B084293MGV', 'domain': 'com', 'light_request': 'true'} -> 500, retry 1 in 2.9 s
+2026-12-09 15:03:33,184 INFO product {'query': 'B0DM3GJGSK', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:33,919 INFO product {'query': 'B099HZG89P', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:34,530 INFO product {'query': 'B0DX3J6MT7', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:36,394 INFO product {'query': 'B0HFMV9KL6', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:37,891 INFO product {'query': 'B0GGV5TZD6', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:38,709 WARNING product {'query': 'B0845Z2TC5', 'domain': 'com', 'light_request': 'true'} -> 500, retry 1 in 2.7 s
+2026-12-09 15:03:39,892 INFO product {'query': 'B098LG3N6R', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:41,117 WARNING product {'query': 'B084293MGV', 'domain': 'com', 'light_request': 'true'} -> 500, retry 2 in 4.9 s
+2026-12-09 15:03:41,440 INFO product {'query': 'B00MVWGQX0', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:42,593 ERROR product {'query': 'B08429Z8NY', 'domain': 'com', 'light_request': 'true'} failed after 4 attempts
+2026-12-09 15:03:45,027 WARNING product {'query': 'B0845Z2TC5', 'domain': 'com', 'light_request': 'true'} -> 500, retry 2 in 4.6 s
+2026-12-09 15:03:45,909 INFO product {'query': 'B008JC26E4', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:46,004 INFO product {'query': 'B0G2T2L38F', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:46,111 INFO product {'query': 'B0DPLPGZHF', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:49,258 INFO product {'query': 'B0DDMCDK4H', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:49,322 INFO product {'query': 'B09F9XMRG5', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:51,490 WARNING product {'query': 'B089QWDQ3M', 'domain': 'com', 'light_request': 'true'} -> 500, retry 1 in 2.7 s
+2026-12-09 15:03:52,872 INFO product {'query': 'B09DKQWTNC', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:53,211 WARNING product {'query': 'B084293MGV', 'domain': 'com', 'light_request': 'true'} -> 500, retry 3 in 8.6 s
+2026-12-09 15:03:54,647 WARNING product {'query': 'B0845Z2TC5', 'domain': 'com', 'light_request': 'true'} -> 500, retry 3 in 8.7 s
+2026-12-09 15:03:55,335 INFO product {'query': 'B0788F3R8X', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:56,370 INFO product {'query': 'B0BHPRRS6C', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:58,649 INFO product {'query': 'B0CV2HGKDQ', 'domain': 'com', 'light_request': 'true'} -> 200, 5 credits
+2026-12-09 15:03:59,078 WARNING product {'query': 'B089QWDQ3M', 'domain': 'com', 'light_request': 'true'} -> 500, retry 2 in 4.4 s
+2026-12-09 15:04:07,262 ERROR product {'query': 'B084293MGV', 'domain': 'com', 'light_request': 'true'} failed after 4 attempts
+2026-12-09 15:04:08,431 ERROR product {'query': 'B0845Z2TC5', 'domain': 'com', 'light_request': 'true'} failed after 4 attempts
+2026-12-09 15:04:08,820 WARNING product {'query': 'B089QWDQ3M', 'domain': 'com', 'light_request': 'true'} -> 500, retry 3 in 8.4 s
+2026-12-09 15:04:21,956 ERROR product {'query': 'B089QWDQ3M', 'domain': 'com', 'light_request': 'true'} failed after 4 attempts
+96 ok, 4 failed, 480 credits

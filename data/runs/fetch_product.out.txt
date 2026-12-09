@@ -1,0 +1,14 @@
+2026-12-09 14:51:25,492 INFO product {'query': 'B0BNWCWG7L', 'domain': 'com'} -> 200, 5 credits
+{
+  "asin": "B0BNWCWG7L",
+  "parent_asin": "B0BNWCWG7L",
+  "product_name": "LEGO Icons The Lord of The Rings: Rivendell 10316",
+  "brand": null,
+  "price": 499.99,
+  "price_buybox": 499.99,
+  "currency": "USD",
+  "stock": "In Stock",
+  "rating": 4.8,
+  "reviews_count": 890,
+  "url": "https://www.amazon.com/dp/B0BNWCWG7L?language=en_US"
+}

@@ -1,0 +1,3 @@
+2026-12-09 14:51:30,136 INFO search {'query': 'mechanical keyboard', 'domain': 'com', 'pages': 1} -> 200, 5 credits
+27 results: 16 organic ASINs, 10 sponsored, 1 duplicates
+['B0D14N2QZF', 'B0CF3VGQFL', 'B08Z6X4NK3', 'B0C9ZJHQHM', 'B0G3PTHM36', 'B0DBZGH5XM', 'B09LK1P1RD', 'B07ZGDPT4M', 'B07ZGDD6B1', 'B0FGGZK4X7']
