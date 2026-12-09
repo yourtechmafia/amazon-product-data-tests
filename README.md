@@ -9,12 +9,13 @@ Tested on December 9, 2026, with Python 3.15.2, requests 2.34.2, pydantic 2.14.4
 | Test | Result |
 | --- | --- |
 | 100-ASIN batch, 5 workers (run 1) | 96 ok, 4 failed, 480 credits, 122 s; median 3.69 s, p95 4.77 s per product |
-| Failures | All 4 were vitamin D3 ASINs that redirect to pharmacy.amazon.com: `500 Amazon returned an empty page`, 0 credits, in light and full mode |
+| Failures | All 4 were vitamin D3 ASINs that redirect to pharmacy.amazon.com: `500 Amazon returned an empty page` on every attempt (including a full-mode retry), 0 credits |
 | Run 2, about 10 minutes later | Same 96/4 split. 0 price changes, 4 Buy Box seller changes |
 | Search, 8 keywords | 491 rows, 464 unique ASINs, 163 sponsored (33%), 6 with price 0 |
 | Field completeness (96 products) | See `data/run1_completeness.json`. Top-level brand 85% (100% with `product_details` fallback), review text 0% |
-| 3 US ZIP codes, 10 ASINs | Price identical 10/10, delivery promise different 10/10 |
+| 3 US delivery locations (default New York 10017, 90210, 60601), 10 ASINs | Price identical 10/10, delivery promise different 10/10 |
 | amazon.co.uk and amazon.de, 5 ASINs | Same ASIN, different pack size (Optimum Nutrition 5 lb vs 2.28 kg); several listings with no Buy Box (`price_buybox: -1`) |
+| Localization parameters | `country` matching `domain` (us on .com): 400, 0 credits. `currency=EUR` on .com: still USD. `language` set (es on .com, en on .de): 500 on 3 of 3 requests, 0 credits |
 | Error billing | Malformed ASIN: 400, 0 credits. Well-formed ASIN that doesn't exist: 404, 5 credits (3 of 3) |
 
 ## Layout
