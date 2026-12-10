@@ -7,7 +7,8 @@ from product_record import ProductRecord
 CURRENCY = {"com": "USD", "co.uk": "GBP", "de": "EUR", "fr": "EUR", "ca": "CAD", "co.jp": "JPY"}
 # Check "currently unavailable" first: that message also says "back in stock".
 STOCK = [("currently unavailable", "unavailable"), ("out of stock", "out_of_stock"),
-         (r"only \d+ left", "low_stock"), ("^in stock", "in_stock")]
+         ("in stock soon", "out_of_stock"), (r"only \d+ left", "low_stock"),
+         ("^in stock", "in_stock")]
 
 
 def positive(value):
@@ -16,7 +17,7 @@ def positive(value):
 
 
 def availability(stock):
-    text = (stock or "").lower()
+    text = (stock or "").strip().lower()
     return next((label for pattern, label in STOCK if re.search(pattern, text)), "unknown")
 
 
@@ -58,6 +59,6 @@ with open(sys.argv[2], "w") as good, open(sys.argv[3], "w") as failed:
             if row["status"] != 200:
                 raise ValueError(f"HTTP {row['status']}: {row['body']}")
             good.write(ProductRecord(**normalize(row)).model_dump_json() + "\n")
-        except (ValueError, KeyError, AttributeError) as exc:  # bad data, missing keys, odd bodies
+        except (ValueError, KeyError, AttributeError, TypeError) as exc:  # bad or odd bodies
             failed.write(json.dumps({"asin": row["asin"], "captured_at": row["captured_at"],
                                      "reason": str(exc)}) + "\n")
