@@ -15,7 +15,8 @@ log = logging.getLogger("amazon")
 
 
 def call_amazon(endpoint, params, max_attempts=4):
-    """Call a ScrapingBee Amazon endpoint. Returns (status, body, credits)."""
+    """Call a ScrapingBee Amazon endpoint. Returns (status, body, credits for all attempts)."""
+    credits = 0
     for attempt in range(1, max_attempts + 1):
         try:
             resp = requests.get(
@@ -25,9 +26,10 @@ def call_amazon(endpoint, params, max_attempts=4):
                 timeout=60,  # the API retries internally for up to 30 s
             )
         except requests.RequestException as exc:  # timeouts, dropped connections
-            status, body, credits = None, {"error": type(exc).__name__}, 0
+            status, body = None, {"error": type(exc).__name__}
         else:
-            status, credits = resp.status_code, int(resp.headers.get("Spb-cost", 0))
+            status = resp.status_code
+            credits += int(resp.headers.get("Spb-cost", 0))
             try:
                 body = resp.json()
             except ValueError:

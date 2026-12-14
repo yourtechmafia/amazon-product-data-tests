@@ -16,6 +16,7 @@ Tested on December 9, 2026, with Python 3.15.2, requests 2.34.2, pydantic 2.14.4
 | 3 US delivery locations (default New York 10017, 90210, 60601), 10 ASINs | Price identical 10/10, delivery promise different 10/10 |
 | amazon.co.uk and amazon.de, 5 ASINs | Same ASIN, different availability and price. Black+Decker coffee maker `B01GJOMWVA`: $34.99 and in stock on .com, "Currently unavailable" on .co.uk and .de. Brooks `B0DM37H7G6`: $109.95 on .com, no Buy Box (`price_buybox: -1`) on .co.uk, €191 on .de |
 | Localization parameters | `country` matching `domain` (us on .com): 400, 0 credits. `currency=EUR` on .com: still USD. `language` set (es on .com, en on .de): 500 on 3 of 3 requests, 0 credits |
+| Search-to-product chain (Dec 14) | 1 search page ("mechanical keyboard") gave 16 organic ASINs; batch fetched 16/16 in 12 s; all 16 normalized; 85 credits (5 + 80). Files in `data/chain/` |
 | Error billing | Malformed ASIN: 400, 0 credits. Well-formed ASIN that doesn't exist: 404, 5 credits (3 of 3) |
 
 ## Layout
@@ -31,6 +32,7 @@ Tested on December 9, 2026, with Python 3.15.2, requests 2.34.2, pydantic 2.14.4
   - `localization.py`: ZIP and marketplace matrix.
   - `retry_test.py`: retry path against a local server.
   - `edge_cases.py`: saved edge cases through the normalizer. The raw probe files it reads aren't published.
+- `data/chain/`: the Dec 14 search-to-product chain run (ASIN list, batch log, normalized records).
 - `data/`: ASIN list, search stats, normalized runs, failure files, completeness, localization results and logs (`data/runs/`). Raw API responses (`data/raw/`) aren't published, because they're copies of Amazon page content.
 
 ## Run it

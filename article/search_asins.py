@@ -19,3 +19,6 @@ for item in results.get("products", []):
 print(f"{len(results.get('products', []))} results: {len(asins)} organic ASINs, "
       f"{sponsored} sponsored, {duplicates} duplicates")
 print(asins[:10])
+
+with open("asins.txt", "w") as out:  # input for batch_asins.py
+    out.write("\n".join(asins) + "\n")

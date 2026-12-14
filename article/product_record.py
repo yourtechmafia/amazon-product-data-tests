@@ -12,7 +12,7 @@ class ProductRecord(BaseModel):
     asin: str = Field(pattern=ASIN)
     parent_asin: str | None = Field(pattern=ASIN)
     captured_at: datetime
-    zip_code: str | None
+    request_context: dict[str, str]
     title: str = Field(min_length=1)
     brand: str | None
     currency: str = Field(pattern=r"^[A-Z]{3}$")
@@ -22,7 +22,7 @@ class ProductRecord(BaseModel):
     availability_raw: str | None
     availability_normalized: Literal["in_stock", "low_stock", "out_of_stock", "unavailable", "unknown"]
     rating: float | None = Field(ge=1, le=5)
-    review_count: int = Field(ge=0)
+    review_count: int | None = Field(ge=0)
     buy_box_seller: str | None
     variation_count: int = Field(ge=0)
     flags: list[str]

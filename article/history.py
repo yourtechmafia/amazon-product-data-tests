@@ -26,5 +26,6 @@ changes = db.execute("""
     WHERE prev_at IS NOT NULL AND (prev_price IS NOT price
           OR prev_availability IS NOT availability OR prev_seller IS NOT buy_box_seller)""")
 for asin, old, new, old_stock, stock, old_seller, seller, new_reviews in changes:
+    reviews = "reviews n/a" if new_reviews is None else f"{new_reviews:+d} reviews"
     print(f"{asin}: price {old} -> {new}, {old_stock} -> {stock}, "
-          f"seller {old_seller} -> {seller}, {new_reviews:+d} reviews")
+          f"seller {old_seller} -> {seller}, {reviews}")

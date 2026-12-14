@@ -30,7 +30,7 @@ def normalize(row):
         "asin": body["asin"],
         "parent_asin": body.get("parent_asin") or None,
         "captured_at": row["captured_at"],
-        "zip_code": context.get("zip_code"),
+        "request_context": context,
         "title": body.get("product_name"),
         "brand": body.get("brand") or details.get("brand_name"),
         "currency": body.get("currency"),
@@ -40,13 +40,14 @@ def normalize(row):
         "availability_raw": body.get("stock") or None,
         "availability_normalized": availability(body.get("stock")),
         "rating": positive(body.get("rating")),
-        "review_count": body.get("reviews_count") or 0,
+        "review_count": body.get("reviews_count"),
         "buy_box_seller": (body.get("featured_merchant") or {}).get("name"),
         "variation_count": len(body.get("variations") or []),
         "flags": [],
     }
-    if record["price"] is None:
-        record["flags"].append("no_buy_box_price")
+    if record["price"] is None:  # -1 means no Buy Box. Any other gap is unexplained.
+        no_buy_box = body.get("price_buybox") == -1
+        record["flags"].append("no_buy_box_price" if no_buy_box else "price_missing")
     if record["currency"] != CURRENCY.get(context["domain"], record["currency"]):
         record["flags"].append("currency_mismatch")
     return record

@@ -4,7 +4,10 @@
   "asin": "B0DD5LWYBK",
   "parent_asin": "B0FNNFQ7ZT",
   "captured_at": "2026-12-09T13:53:04Z",
-  "zip_code": null,
+  "request_context": {
+    "domain": "com",
+    "light_request": "true"
+  },
   "title": "OtterBox iPhone 16 Defender Series Case - Black",
   "brand": "OtterBox",
   "currency": "USD",
